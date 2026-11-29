@@ -4,17 +4,16 @@ Las notas están codificadas en base64 dentro de cada archivo. En algunos casos 
 se pasaron a mono o se ajustó el volumen. Para los instrumentos tomados de un banco de sonidos
 (.sf2/.sf3), cada nota se grabó por separado con FluidSynth.
 
-Piano (sonidos.js): Salamander Grand Piano, de Alexander Holm.
+Piano (sonidos.js), toque suave y fuerte: Salamander Grand Piano, de Alexander Holm.
   Licencia Creative Commons Atribución 3.0 (CC BY 3.0): https://creativecommons.org/licenses/by/3.0/
-Contrabajo (sonidos.js): FluidR3_GM, de Frank Wen. CC BY 3.0.
-  Pasado a MP3 por midi-js-soundfonts, Copyright (c) 2012 Benjamin Gleitzman, licencia MIT.
+Contrabajo (sonidos.js): Versilian Studios Chamber Orchestra 2 Community Edition (VSCO 2 CE). CC0 1.0.
 Batería (sonidos.js): Virtuosity Drums, de Versilian Studios. CC0 1.0 (dominio público).
 Escobillas y bombo (snd-perc.js): Swirly Drums, de Karoryfer Samples. CC0 1.0.
 Percusión (snd-perc.js): Versilian Community Sample Library (VCSL), de Versilian Studios. CC0 1.0.
 Guitarra criolla (snd-gtr.js): Spanish Classical Guitar, del proyecto FreePats. CC0 1.0.
 Bandoneón (snd-band.js): Bandoneón v2, de Jörg Bleymehl. De uso libre, también comercial y en programas.
-Acordeón, violín, bajo eléctrico, órgano, piano eléctrico, mandolina, flauta de pan, timbales y maracas
-(snd-acc.js, snd-vln.js, snd-ebass.js, snd-organ.js, snd-epiano.js, snd-andino.js, snd-perc.js):
+Acordeón, violín, bajo eléctrico, órgano, piano eléctrico, mandolina, flauta de pan, flauta, saxo, trompeta, timbales y maracas
+(snd-acc.js, snd-vln.js, snd-ebass.js, snd-organ.js, snd-epiano.js, snd-andino.js, snd-mel.js, snd-perc.js):
   MuseScore General, Copyright (c) S. Christian Collins. Licencia MIT:
 
   Permission is hereby granted, free of charge, to any person obtaining a copy of this software
